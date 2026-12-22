@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Мой экран</string>
+    <string name="inputs">Входы</string>
+    <string name="apps">Приложения</string>
+    <string name="no_apps">ТВ-приложения появятся здесь после установки.</string>
+    <string name="open_failed">Не удалось открыть «%1$s».</string>
+    <string name="hdmi_waiting">Подключение к %1$s…</string>
+    <string name="hdmi_no_signal">На %1$s нет сигнала</string>
+    <string name="hdmi_failed">Не удалось открыть %1$s</string>
+    <string name="hdmi_status">%1$s\n\nНазад — к плиткам</string>
+    <string name="settings">Настройки</string>
+    <string name="hdmi">HDMI</string>
+    <string name="choose_apps">Выбрать</string>
+    <string name="selection_title">Приложения на главной</string>
+    <string name="show_all">Показывать все</string>
+    <string name="save">Сохранить</string>
+    <string name="selection_marker">＋</string>
+    <string name="wallpaper">Фон</string>
+    <string name="pick_photo">Выбрать фото</string>
+    <string name="reset_photo">Стандартный фон</string>
+    <string name="import_photo">Загрузить background.jpg с Mac</string>
+    <string name="no_picker">Для выбора фото нужен файловый менеджер с поддержкой выбора изображений.</string>
+    <string name="photo_error">Не удалось загрузить фон. Проверьте файл и свободное место.</string>
+    <string name="tile_transparency">Прозрачность плиток</string>
+    <string name="input_connected">Подключён</string>
+    <string name="input_standby">Ожидание</string>
+    <string name="input_disconnected">Не подключено</string>
+    <string name="input_unknown">Нет данных</string>
+    <string name="input_description">%1$s, %2$s</string>
+</resources>

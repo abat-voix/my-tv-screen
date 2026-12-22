@@ -1,0 +1,8 @@
+<resources>
+    <style name="LauncherTheme" parent="android:style/Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#101B23</item>
+        <item name="android:colorAccent">#9BEBCB</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
