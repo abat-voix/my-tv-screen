@@ -1,10 +1,10 @@
 ![Мой экран](app/src/main/res/drawable-xhdpi/tv_banner.png)
 
-# Мой экран
+# My TV Screen
 
-Лаунчер на Kotlin для Android TV с управлением с пульта. На одном экране собраны любимые приложения, входы HDMI, часы и состояние сети. Встроенной рекламы и рекомендаций нет.
+«Мой экран» — лаунчер на Kotlin для Android TV с управлением с пульта. На одном экране собраны любимые приложения, входы HDMI, часы и состояние сети. Встроенной рекламы и рекомендаций нет.
 
-**[Скачать APK 0.6.2](https://github.com/abat-voix/xiaomi_tv/releases/download/v0.6.2/xiaomi-tv-launcher-0.6.2-debug.apk)** · [Описание выпуска и SHA-256](https://github.com/abat-voix/xiaomi_tv/releases/tag/v0.6.2)
+**[Скачать APK 0.6.2](https://github.com/abat-voix/my-tv-screen/releases/download/v0.6.2/xiaomi-tv-launcher-0.6.2-debug.apk)** · [Описание выпуска и SHA-256](https://github.com/abat-voix/my-tv-screen/releases/tag/v0.6.2)
 
 Это предварительная отладочная сборка для тестирования. Проверена на Xiaomi TV A Pro 43 (MiTV-MZTU1, stepup). Независимый проект, не связан с Xiaomi.
 
